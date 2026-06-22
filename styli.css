@@ -1,0 +1,78 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f9f4;
+    color: #333;
+}
+
+header {
+    background-color: #2e7d32; /* Verde Agrinho */
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* Layout em Flexbox (Unidade 3) */
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.conteudo-principal {
+    flex: 3;
+}
+
+.barra-lateral {
+    flex: 1;
+    background-color: #e8f5e9;
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+/* Estilo dos Cards de Post */
+.post {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.post h2 {
+    color: #2e7d32;
+    margin-top: 0;
+}
+
+.data {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+/* Botão de Curtir */
+.btn-curtir {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-curtir:hover {
+    background-color: #1b5e20;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 40px;
+}
